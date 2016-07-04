@@ -1,3 +1,5 @@
+0. 'git clone https://github.com/ROBOTIS-Leon/ManipulatorXdemo.git'
+
 1. go to '/c/build/linux64/'
 2. 'sudo make'
 

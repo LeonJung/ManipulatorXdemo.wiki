@@ -1,6 +1,6 @@
 0. 'git clone https://github.com/ROBOTIS-Leon/ManipulatorXdemo.git'
 
-1. go to '/c/build/linux64/'
+1. go to '/c/build/linux32/'
 2. 'sudo make'
 
 3. go to '/python/manipulator_x_demo/'

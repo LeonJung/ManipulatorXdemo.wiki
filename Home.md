@@ -1,9 +1,12 @@
 1. ID: pi
    PassWord : raspberry
 
---------------------- This would be prepared previously.
+-- This would be prepared previously.
+
 2. 'git clone https://github.com/ROBOTIS-Leon/ManipulatorXdemo.git'
----------------------
+
+--
+
 
 
 3. 'cd ManipulatorXdemo/c/build/linux32/'

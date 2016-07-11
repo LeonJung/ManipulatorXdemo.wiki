@@ -23,3 +23,7 @@ The procedures shown below would be prepared previously in the demo.
   1. `cd c/build/linux32/`
   2. `make`
   3. `cd ../../../`
+
+-----------------------------------------------
+
+[[#Hardwares]]
